@@ -1,13 +1,15 @@
 ---
 title: "Laser Cutter Build"
 date: 2026-06-02
-draft: true
+draft: false
 showReadingTime: false
 ---
 
-*Draft — content to follow.*
+Building a laser cutter from scratch — enclosure, motion system, and the software stack to drive it. 
 
-Building a laser cutter from scratch — enclosure, motion system, and the software stack to drive it. The control interface is one of the [touchscreen HUD machines](/projects/touchscreen-hud/), repurposed as a dedicated panel.
+I am following along a build my brother put together — he sells his own electronics kits and boards over at [Lectronz](https://lectronz.com/stores/tweetys-wild-thinking) and [Tindie](https://www.tindie.com/stores/tweetydabird/), worth a look if you're into that kind of thing.
+
+The control interface is one of the [touchscreen HUD machines](/projects/touchscreen-hud/), repurposed as a dedicated panel.
 
 ---
 
@@ -28,6 +30,8 @@ Frame stands on 20-series T-slot extrusion — designed parametric feet for it, 
 ## Motion System
 
 *Build notes to follow.*
+
+Stepper motors are mounted via a printed standoff: [NEMA17 Motor Spacer](/garage/nema17-spacer/).
 
 ---
 
