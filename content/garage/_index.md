@@ -41,6 +41,7 @@ Building a laser cutter from scratch — enclosure, motion system, and a touchsc
 - [NEMA17 Motor Spacer](/garage/nema17-spacer/) — parametric standoff for the stepper motors on the [laser cutter](/garage/laser-cutter/)'s motion system
 - [Ping-Pong Ball-Catch Net Mount](/garage/pingis-bracket/) — rail-clamping bracket and plywood spacers for a training-robot catch net
 - [Door & Window Guard — Bud](/garage/door-window-guard/) — nephew's window/door guard, found models need the body elongated to fit
+- [Tea Bag Stand — Fika Box](/garage/tea-stand/) — hinged, rain-shedding tea bag box with a two-colour teapot inlay for an outdoor fika stand
 
 ---
 
