@@ -13,7 +13,7 @@
 #           STL and together with the lid in one pre-coloured 3MF (separate
 #           STLs get auto-centred by the slicer and lose their alignment).
 #           Outline comes from draw_teapot.py -> teapot_contours.json.
-#   pin  -- 3mm stainless rod, HINGE_LEN long, through all knuckles. Snug in
+#   pin  -- 2mm stainless rod, HINGE_LEN long, through all knuckles. Snug in
 #           the box knuckles, free in the lid knuckles.
 #
 # Hinge: alternating box / lid knuckles on a pin axis just behind the back
@@ -49,7 +49,7 @@ ARGV = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 # pin clearances and the stop angle before printing the full stand.
 TEST_PIECE = "--test" in ARGV
 
-INNER_L = 160.0   # mm -- X, along the row of bags
+INNER_L =  80.0   # mm -- X, along the row of bags
 INNER_W =  95.0   # mm -- Y, envelope width
 INNER_H =  85.0   # mm -- Z, envelope height + headroom
 
@@ -68,23 +68,23 @@ NOTCH_DEPTH  = 15.0   # mm -- down from the rim
 NOTCH_R      = 6.0    # mm -- bottom corner radius
 
 # Hinge (all knuckle geometry is relative to the pin axis)
-HINGE_LEN   = 120.0   # mm -- total knuckle span, centred on X
-HINGE_SEGS  = 5       # odd: box, lid, box, lid, box
+HINGE_LEN   =  60.0   # mm -- total knuckle span, centred on X
+HINGE_SEGS  = 3       # odd: box, lid, box
 KN_R        = 4.0     # mm -- knuckle outer radius
 KN_GAP      = 0.8     # mm -- knuckle to back-wall outer face
 KN_TOPCLR   = 0.4     # mm -- knuckle top below the lid top face
 KN_CLR      = 0.4     # mm -- axial gap between knuckles
 KN_EMBED    = 0.8     # mm -- box knuckle web into the back wall
 TAB_INSET   = 0.2     # mm -- lid slab tab edges inset from knuckle ends
-PIN_HOLE_BOX = 3.2    # mm -- 3mm pin, snug
-PIN_HOLE_LID = 3.6    # mm -- 3mm pin, free running
+PIN_HOLE_BOX = 2.2    # mm -- 2mm pin, snug
+PIN_HOLE_LID = 2.6    # mm -- 2mm pin, free running
 STOP_DEG    = 110.0   # deg -- lid rest angle when open
 CAM_R       = KN_R + 2.5   # mm -- cam lobe tip radius
 
 # Teapot inlay, centred on the lid top, spout to the right, upright when
 # read from the front.
 TEAPOT_JSON = "teapot_contours.json"
-TEAPOT_W    = 80.0    # mm -- ink width
+TEAPOT_W    = 60.0    # mm -- ink width
 INLAY_DEPTH = 0.8     # mm -- recess depth = inlay thickness (4 layers @ 0.2)
 
 BOX_RGBA    = (0.92, 0.89, 0.82, 1.0)
