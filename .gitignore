@@ -12,5 +12,7 @@ research/*
 # each project's example_*/ and renders/example_*/ folders instead.
 assets/code/procedural-mesh/scout-name-tags/name_tags/
 assets/code/procedural-mesh/scout-scarf-slide/scarf_slides/
+# Derivative of a MakerWorld Standard-License file — personal use, not redistributable
+assets/code/procedural-mesh/bilresa-wall-switch/backplate_*.stl
 __pycache__/
 
