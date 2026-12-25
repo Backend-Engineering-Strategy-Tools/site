@@ -1,0 +1,17 @@
+{{- /* Bare page without the theme. Stylesheets and scripts
+come from the "styles" and "scripts" front matter lists. */ -}}
+<!DOCTYPE html>
+<html lang="{{ .Params.html_lang | default site.Language.Lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ .Title }}</title>
+<meta name="description" content="{{ .Description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .Params.styles }}<link rel="stylesheet" href="{{ . }}">
+{{ end }}</head>
+<body>
+{{ .Content }}
+{{ range .Params.scripts }}<script src="{{ . }}"></script>
+{{ end }}</body>
+</html>
